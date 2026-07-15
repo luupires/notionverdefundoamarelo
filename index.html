@@ -21,14 +21,19 @@
         align-items: flex-start;
       }
 
-      #date{
-          font-size:12pt;
-          font-weight: bold;
-      }
+      #date {
+  font-size: 12pt;
+  font-weight: bold;
+  color: #b9e1b4;
+}
 
-      body{
-          background-color: #f9f3dc;
-      }
+.greeting {
+  color: #b9e1b4;
+}
+
+body {
+  background-color: #f9f3dc;
+}
     </style>
 </head>
 <body>
@@ -64,11 +69,12 @@
     else if (hrs >= 17 && hrs <= 24)
         greet = 'boa noite.  ';
 
-    document.getElementById('lbl').innerHTML = 
-        <div class="container">
-          <div id="date"> ${date}</div>
-          <div class="greeting">${greet}</div>
-        <div/>
+    document.getElementById('lbl').innerHTML = `
+    <div class="container">
+      <div id="date">${date}</div>
+      <div class="greeting">${greet}</div>
+    </div>
+`;
     ;
 </script> 
 </html>
