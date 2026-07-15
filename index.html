@@ -8,7 +8,6 @@
         font-size: 18pt;
         color: #b9e1b4;
         padding: 5px;
-        border: 1px solid #ffffff;
         justify-content: left;
         line-height: 1.5;
         height:85%;
@@ -42,13 +41,13 @@ body {
 
 <script>
     var weekday = new Array(7);
-    weekday[0] = "domingo";
-    weekday[1] = "segunda";
-    weekday[2] = "terça";
-    weekday[3] = "quarta";
-    weekday[4] = "quinta";
-    weekday[5] = "sexta";
-    weekday[6] = "sábado";
+weekday[0] = "domingo";
+weekday[1] = "segunda-feira";
+weekday[2] = "terça-feira";
+weekday[3] = "quarta-feira";
+weekday[4] = "quinta-feira";
+weekday[5] = "sexta-feira";
+weekday[6] = "sábado";
 
     const monthNames = ["janeiro", "fevereiro", "março", "abril", "maio", "junho",
       "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"
@@ -58,7 +57,7 @@ body {
     var today = new Date();
     var hrs = today.getHours();
     var dayOfWeek = weekday[today.getDay()];
-    var date = `${dayOfWeek}, ${monthNames[today.getMonth()]} ${today.getDate()}, ${today.getFullYear()}`;
+    var date = `${dayOfWeek}, ${today.getDate()} de ${monthNames[today.getMonth()]} de ${today.getFullYear()}`;
 
     var greet;
 
